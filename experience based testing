@@ -1,0 +1,34 @@
+  Advantages and Disadvantages of Experience Based Testing:
+                  ADVANTAGES                                                          DISADVANTAGES
+. Finds Hidden and Critical Defects                                                Highly Dependent on Tester Skill
+  Effective When Documentation Is Poor or Missing                                  Not Systematic or Structured
+  Saves Time                                                                       Difficult to Measure Test Coverage
+  Flexible and Adaptive                                                            Not Easily Repeatable
+  Mimics Real User Behavior                                                        Less Suitable for Large or Safety-Critical Systems
+  Complements Other Testing Techniques                                             Hard to Automate
+
+ Defect Life Cycle:
+The Defect Life Cycle (also called the Bug Life Cycle) describes the various stages a defect goes through from the time it is identified until it is fixed and closed.
+It helps teams to Track defects systematically,Improve communication between testers and developers and to Ensure no defect is forgotten or ignored
+Stages of Defect Life Cycle
+1. New
+Tester identifies a defect and logs it in a defect tracking tool.
+Status is set to New.
+Example: Login fails with valid credentials.
+2. Assigned
+Test lead or manager assigns the defect to a developer for analysis.
+3. Open
+Developer starts working on the defect.
+Status changes to Open.
+4. Fixed
+Developer fixes the defect and updates the status to Fixed.
+Code is checked in for testing.
+5. Retest
+Tester retests the defect using the new build.
+Ensures the issue is actually resolved.
+6. Verified
+Tester confirms the defect is fixed successfully.
+Status becomes Verified.
+7. Closed
+After verification, the defect is closed.
+No further action required.
